@@ -128,4 +128,4 @@ Data ingestion → cleaning → feature engineering → modelling → evaluation
 👤 Author
 
 Werner Visser
-Data Scientist
+MSc Data Science (Woolf)
